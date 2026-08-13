@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "agent-plugin-portable-starter",
+  "version": "0.1.0",
+  "description": "A small Agent Plugins 1.0 starter with one portable skill and local validation.",
+  "author": {
+    "name": "A2Techify"
+  },
+  "repository": "https://github.com/A2Techify-LLC/agent-plugin-portable-starter",
+  "license": "MIT",
+  "keywords": ["agent-plugins", "skills", "mcp", "portable-agents"]
+}
